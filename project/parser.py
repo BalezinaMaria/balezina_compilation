@@ -3,9 +3,13 @@ from lexer import Lexer
 
 @dataclass
 class ASTNode:
-    type: str
-    value: any = None
-    children: list = None
+    # type: str
+    # value: any = None
+    # children: list = None
+    def __init__(self, type_, value=None, children=None):
+        self.type = type_
+        self.value = value
+        self.children = children if children is not None else []
 
     def __repr__(self, level=0):
         indent = "  " * level

@@ -6,7 +6,7 @@ using namespace std;      /* пространство имён std */
 int main() {      
 
     // объявление переменной
-    int x = 42;       
+    int x = 42;  
 
     cout << "Значение x = " << x << endl;     // вывод значения
 

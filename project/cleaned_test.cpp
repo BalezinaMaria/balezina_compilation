@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
-int main() {
+int main() { 
 int x1 = 42; 
-cout << "Значение x " << x << endl;
+cout << "Значение x  << x1 << endl;
 return 0;
 }
